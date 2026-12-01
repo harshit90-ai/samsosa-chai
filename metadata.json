@@ -1,0 +1,8 @@
+{
+  "name": " Samosa & Sweet shop khedi",
+  "description": "Fresh Samosa, Garma-Garam Chai, Snacks and Traditional Indian Mithai in Sharaka Kheri, Kiratpur – Muzzampur Narayan Road, Post Bhojpur, Uttar Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
